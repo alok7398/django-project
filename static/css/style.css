@@ -1,0 +1,56 @@
+body{
+    margin: 0;
+    font-family: Arial;
+}
+.header{
+    background-color:lightseagreen;
+    text-align: center;
+    color:black;
+    padding: 20px;
+}
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    background: lightblue;
+    padding: 15px;
+
+}
+.logo{
+    color: black;
+}
+.nav-links a{
+    color: black;
+    margin: 10px;
+    text-decoration: none;
+}
+.nav-links a:hover{
+    color: yellow;
+}
+.container{
+    padding: 20px;
+}
+.footer{
+    background: lightslategray;
+    color: black;
+    text-align: center;
+    padding: 10px;
+}
+.card-container{
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+.card{
+    width: 200px;
+    border: 1px solid #ddd;
+    padding: 10px;
+    text-align: center;
+    box-shadow: 0 2px 5px gray;
+}
+.card img{
+    width: 100%;
+}
+.card:hover{
+    transform: scale(1.05);
+    transform: 0.3s;
+}
